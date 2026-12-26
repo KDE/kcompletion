@@ -12,10 +12,10 @@
 #include "kcompletionmatcheswrapper_p.h"
 #include "kcomptreenode_p.h"
 
-#include <kcompletionmatches.h>
+#include "kcompletionmatches.h"
 
+#include "kzoneallocator_p.h"
 #include <QSharedPointer>
-#include <kzoneallocator_p.h>
 
 class KCompletionPrivate
 {

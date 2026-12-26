@@ -10,10 +10,10 @@
 #ifndef KCOMBOBOX_H
 #define KCOMBOBOX_H
 
-#include <kcompletion.h>
+#include "kcompletion.h"
 
+#include "kcompletionbase.h"
 #include <kcompletion_export.h>
-#include <kcompletionbase.h>
 
 #include <QComboBox>
 #include <memory>

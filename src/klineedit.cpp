@@ -22,7 +22,7 @@
 #include <KSharedConfig>
 #include <KStandardShortcut>
 
-#include <kcompletionbox.h>
+#include "kcompletionbox.h"
 
 #include <QActionGroup>
 #include <QApplication>

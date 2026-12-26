@@ -8,7 +8,7 @@
 #ifndef KCOMPLETIONBASE_H
 #define KCOMPLETIONBASE_H
 
-#include <kcompletion.h>
+#include "kcompletion.h"
 #include <kcompletion_export.h>
 
 #include <QMap>

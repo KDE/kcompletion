@@ -11,7 +11,7 @@
 #include "kcompletion.h"
 #include "kcomptreenode_p.h"
 
-#include <kcompletionmatches.h>
+#include "kcompletionmatches.h"
 
 class KCOMPLETION_EXPORT KCompletionMatchesWrapper
 {

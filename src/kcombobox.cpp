@@ -11,8 +11,8 @@
 #include "kcombobox.h"
 #include "kcombobox_p.h"
 
+#include "kcompletionbox.h"
 #include <kcompletion_debug.h>
-#include <kcompletionbox.h>
 
 #include <QUrl>
 

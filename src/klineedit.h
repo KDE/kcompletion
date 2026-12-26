@@ -17,9 +17,9 @@
 #ifndef KLINEEDIT_H
 #define KLINEEDIT_H
 
-#include <kcompletion.h>
+#include "kcompletion.h"
+#include "kcompletionbase.h"
 #include <kcompletion_export.h>
-#include <kcompletionbase.h>
 
 #include <QLineEdit>
 #include <memory>

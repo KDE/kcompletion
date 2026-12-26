@@ -10,8 +10,8 @@
 
 #include "kcompletion_export.h"
 
+#include "kzoneallocator_p.h"
 #include <QSharedPointer>
-#include <kzoneallocator_p.h>
 
 class KCompTreeNode;
 

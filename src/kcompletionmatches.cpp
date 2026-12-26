@@ -7,8 +7,8 @@
 
 #include "kcompletionmatches.h"
 
-#include <kcompletion.h>
-#include <kcompletion_p.h> // for KCompletionMatchesWrapper
+#include "kcompletion.h"
+#include "kcompletion_p.h" // for KCompletionMatchesWrapper
 
 class KCompletionMatchesPrivate
 {

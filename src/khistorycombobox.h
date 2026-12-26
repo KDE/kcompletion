@@ -10,7 +10,7 @@
 #ifndef KHistoryComboBoxBOX_H
 #define KHistoryComboBoxBOX_H
 
-#include <kcombobox.h>
+#include "kcombobox.h"
 #include <kcompletion_export.h>
 
 #include <functional>
