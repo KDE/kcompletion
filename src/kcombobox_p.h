@@ -34,7 +34,7 @@ public:
      */
     void init();
 
-    void slotLineEditDeleted(QLineEdit *sender);
+    void slotLineEditDeleted(KLineEdit *sender);
 
     KComboBox *const q_ptr;
 

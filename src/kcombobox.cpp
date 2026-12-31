@@ -21,16 +21,12 @@ void KComboBoxPrivate::init()
     Q_Q(KComboBox);
 }
 
-void KComboBoxPrivate::slotLineEditDeleted(QLineEdit *sender)
+void KComboBoxPrivate::slotLineEditDeleted(KLineEdit *sender)
 {
     Q_Q(KComboBox);
-    // yes, we need those ugly casts due to the multiple inheritance
-    // "sender" is guaranteed to be a KLineEdit (see the connect() to the
-    // destroyed() signal
-    const KCompletionBase *base = static_cast<const KCompletionBase *>(static_cast<const KLineEdit *>(sender));
 
     // is it our delegate, that is destroyed?
-    if (base == q->delegate()) {
+    if (sender == q->delegate()) {
         q->setDelegate(nullptr);
     }
 }
@@ -271,7 +267,7 @@ void KComboBox::setLineEdit(QLineEdit *edit)
         // line edit without us noticing. And KCompletionBase::delegate would
         // be a dangling pointer then, so prevent that. Note: only do this
         // when it is a KLineEdit!
-        d->m_klineEditConnection = connect(edit, &QObject::destroyed, this, [d, edit]() {
+        d->m_klineEditConnection = connect(edit, &QObject::destroyed, this, [d, edit = static_cast<KLineEdit *>(edit)]() {
             d->slotLineEditDeleted(edit);
         });
 
